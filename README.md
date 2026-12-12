@@ -4,18 +4,8 @@
 
 # Your Dog's One-Line Yelp Review of Living With You
 
-> ★★★★☆ Rent-free, meals on time, belly rubs unlimited — deducted one star for vacuuming during my nap and calling it 'cleaning.'
+★★★★☆ Rent-free, meals on time, belly rubs unlimited — deducted one star for vacuuming during my nap and calling it 'cleaning.'
 
-## Run
+Run: `OUTPUT_DIR=/tmp/out python3 main.py`
 
-```bash
-OUTPUT_DIR=/output python3 main.py
-cat /output/entry.txt
-```
-
-Python standard library only. Deterministic: every run writes the same single line to `entry.txt` in `OUTPUT_DIR` (default `/output`).
-
-## Verified output
-
-- Length: 127 characters (single line)
-- SHA-256 of `entry.txt`: `970f83f21c04fc6165cb4f06836d3258cb18d91308b994d63fe484c5aa170058`
+127 characters · sha256 `970f83f21c04fc6165cb4f06836d3258cb18d91308b994d63fe484c5aa170058`
